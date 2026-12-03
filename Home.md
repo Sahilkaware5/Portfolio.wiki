@@ -1,1 +1,1 @@
-[Open My Portfolio](file:///Users/sahildnyaneshwarkaware/Downloads/portfolio/portfolio-site.html#projects)
+[Open My Portfolio](https://agent-6b11b86adfcd63--statuesque-marigold-596cf7.netlify.app/)
